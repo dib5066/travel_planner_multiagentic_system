@@ -154,3 +154,6 @@ Every response follows the same shape (`SessionResponse` in `api.py`) with a `st
 - **`Tool 'X' not found` errors from an agent** — usually means an MCP server failed to start;
   check the API server logs for the underlying subprocess error, and confirm the relevant API key
   (Tavily/Aviationstack/OpenWeatherMap) is set in `.env`.
+
+
+- **`Testing the webhook changes is it detect or not` 
